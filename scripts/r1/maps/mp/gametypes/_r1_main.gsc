@@ -15,6 +15,7 @@ init()
 	maps\mp\gametypes\_r1_admin::init();	// the endgame host command
 	maps\mp\gametypes\_r1_motd::init();	// first-spawn sv_motd / g_motd display
 	maps\mp\gametypes\_r1_score_bar319::init();
+	maps\mp\gametypes\_r1_dwarf_pads319::init();
 	level thread retireObjectivePointsAtGameEnd();
 }
 

@@ -17,6 +17,8 @@ history from the previous scheme; the CoD4x server history follows them.
   materials, the scoreboard font, one fade-in instead of typed text, no black and white filter, and no points popup on
   the last kill. (`_hud_message.gsc`, `_gamelogic.gsc`, `_rank.gsc`)
 - Added: the red kill marker plays `mp_hit_kill` instead of the normal hit sound. (`_damagefeedback.gsc`)
+- Added: the bounce pads on Dwarf work: Sprint on or just above a pad launches the player forward.
+  (`_r1_dwarf_pads319.gsc`)
 
 ## 0.9.1 - 2026-12-22
 
