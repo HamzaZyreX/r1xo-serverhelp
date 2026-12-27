@@ -9,6 +9,8 @@ history from the previous scheme; the CoD4x server history follows them.
 
 - Fixed: a class's weapon camo now shows in the match, not only in the lobby. (`src/codol/snapshot/codol_qa_inventory.c`)
 - Fixed: a knife lunge now carries the player to the target. (`src/codol/r319/codol_319_pmweapon_bridge.c`)
+- Added: HUD elements can use the 3.19 client's fonts 8 to 15 as `font8` .. `font15`; `font8` is the narrow scoreboard
+  font. (`src/asmsource/_g_hudelem.asm`, `src/codol/snapshot/codol_engine_state.c`)
 
 ## 0.9.1 - 2026-12-22
 
