@@ -19,6 +19,8 @@ history from the previous scheme; the CoD4x server history follows them.
 - Added: the red kill marker plays `mp_hit_kill` instead of the normal hit sound. (`_damagefeedback.gsc`)
 - Added: the bounce pads on Dwarf work: Sprint on or just above a pad launches the player forward.
   (`_r1_dwarf_pads319.gsc`)
+- Added: the class melee weapon has its own slot: hold Melee to draw it, next weapon returns to the primary and
+  previous weapon to the secondary. (`_r1_melee_slot319.gsc`)
 
 ## 0.9.1 - 2026-12-22
 
