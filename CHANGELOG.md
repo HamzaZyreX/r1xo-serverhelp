@@ -13,6 +13,9 @@ history from the previous scheme; the CoD4x server history follows them.
   font. (`src/asmsource/_g_hudelem.asm`, `src/codol/snapshot/codol_engine_state.c`)
 - Fixed: Team Deathmatch counts 1 per kill instead of 100, so a match ends at the lobby's kill limit (default 75), and
   the HUD score bar fills up to the limit. (`war.gsc`, `_r1_score_bar319.gsc`)
+- Changed: the end-of-match screen follows the original: team bands from the client's `matchresult_team_background`
+  materials, the scoreboard font, one fade-in instead of typed text, no black and white filter, and no points popup on
+  the last kill. (`_hud_message.gsc`, `_gamelogic.gsc`, `_rank.gsc`)
 
 ## 0.9.1 - 2026-12-22
 
