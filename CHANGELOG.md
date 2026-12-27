@@ -7,6 +7,8 @@ history from the previous scheme; the CoD4x server history follows them.
 
 ## Unreleased
 
+- Fixed: a class's weapon camo now shows in the match, not only in the lobby. (`src/codol/snapshot/codol_qa_inventory.c`)
+
 ## 0.9.1 - 2026-12-22
 
 - Added (Zombies & Net): Implemented 3.19 18-bit `EV_PLAY_FX_ON_TAG` / `EV_STOP_FX_ON_TAG` wire packing so
